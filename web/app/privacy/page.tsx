@@ -36,8 +36,9 @@ const topics = [
     id: "wallet",
     heading: "Wallet and public transactions",
     content: <>
-      <p>The Bombyx Wallet extension encrypts recovery material on your device. Your password and recovery words stay in the extension. It also stores your network preferences and the last transaction reference. When you approve a connection, the requesting site receives your public address. A signature or signed transaction requires separate approval.</p>
-      <p>Checking a balance or looking up a transaction sends the relevant address or identifier to the selected node or explorer. Its operator can see the request and your IP address. Sending a payment submits the signed transaction to a node.</p>
+      <p>The Bombyx Wallet extension stores your password-encrypted wallet, account names and addresses, network settings, connected sites and recent transaction references on your device. Your password and recovery words stay in the extension. While the wallet is unlocked, the browser keeps the decrypted seed in session memory and clears it when the wallet locks or you close the browser. The extension does not use analytics.</p>
+      <p>When you approve a connection, the site receives only the public address of the one account you choose for it. Each signature, payment and contract call requires separate approval.</p>
+      <p>To check balances and look up transactions, the extension sends public addresses and transaction IDs to the node and explorer you select. Their operators can see the requests and your IP address. When you send a payment or submit a contract call, the extension sends the signed transaction to the selected node.</p>
       <p>Confirmed transactions can reveal addresses, amounts and other transaction data. Anyone can copy these records and may be able to associate them with you. Bombyx Labs cannot erase records from independent copies of the blockchain. Removing a wallet or clearing browser data does not remove transaction history from the network.</p>
     </>,
   },

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, type ReactNode } from "react";
 import { lineOpacity, startEngine } from "@/lib/metamorphosis/engine";
-import { newTab, quickstart, siteLink } from "@/lib/sites";
+import { newTab, publicDevnet, siteLink } from "@/lib/sites";
 
 const lines = [
   "Work, transformed.",
@@ -80,8 +80,8 @@ export function Metamorphosis({ children }: { children: ReactNode }) {
             <span ref={silk} className="silk" aria-hidden="true" />
             <p>Useful work,<br />taking flight.</p>
             <nav aria-label="Explore Bombyx" className="final-links">
-              <a href={quickstart} {...newTab}>Get started <span aria-hidden="true">↗</span></a>
-              <a {...siteLink("whitepaper")} type="application/pdf">White Paper <span aria-hidden="true">↗</span></a>
+              <a href={publicDevnet} {...newTab}>Join the devnet <span aria-hidden="true">↗</span></a>
+              <a {...siteLink("whitepaper")}>White Paper <span aria-hidden="true">↗</span></a>
             </nav>
           </div>
         </section>

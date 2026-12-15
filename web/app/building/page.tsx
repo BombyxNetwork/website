@@ -1,16 +1,20 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
+import { siteMetadata } from "@/lib/seo";
 import { Weaving } from "./weaving";
 import "./building.css";
 
+const title = "Building";
+const description = "This page is still taking shape.";
+
 export const metadata: Metadata = {
-  title: "Building",
-  description: "This page is still taking shape.",
+  title,
+  description,
   robots: { index: false, follow: true },
   alternates: null,
-  openGraph: null,
-  twitter: null,
+  openGraph: { ...siteMetadata.openGraph, title, description, url: "/building" },
+  twitter: { ...siteMetadata.twitter, title, description },
 };
 
 export default function Building() {

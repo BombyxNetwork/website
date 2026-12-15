@@ -55,7 +55,7 @@ export function Header({ home = "#top" }: { home?: string }) {
             <a className="menu-directory" href="#links">All links <span aria-hidden="true">↓</span></a>
           </div>
         </details>
-        <a className="white-paper" {...siteLink("whitepaper")} type="application/pdf">
+        <a className="white-paper" {...siteLink("whitepaper")}>
           White Paper
           <svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none">
             <path d="M3 11 11 3M3 3h8v8" stroke="currentColor" strokeWidth="1.4" />
