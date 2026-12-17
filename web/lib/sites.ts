@@ -1,7 +1,7 @@
 export const sites = {
   privacy: "/privacy",
   whitepaper: "/whitepaper",
-  ecosystem: process.env.NEXT_PUBLIC_ECOSYSTEM_URL || "/building",
+  ecosystem: process.env.NEXT_PUBLIC_ECOSYSTEM_URL || "https://ecosystem.bombyx.network",
   docs: process.env.NEXT_PUBLIC_DOCS_URL || "https://docs.bombyx.network",
   explorer: process.env.NEXT_PUBLIC_EXPLORER_URL || "https://explorer.devnet.bombyx.network",
   wallet: process.env.NEXT_PUBLIC_WALLET_URL || "https://wallet.devnet.bombyx.network",
