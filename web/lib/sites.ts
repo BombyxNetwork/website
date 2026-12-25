@@ -8,8 +8,8 @@ export const sites = {
   console: process.env.NEXT_PUBLIC_CONSOLE_URL || "https://console.devnet.bombyx.network",
   provider: process.env.NEXT_PUBLIC_PROVIDER_URL || "https://provider.devnet.bombyx.network",
   faucet: process.env.NEXT_PUBLIC_FAUCET_URL || "https://faucet.devnet.bombyx.network",
-  status: process.env.NEXT_PUBLIC_STATUS_URL || "/building",
-  developers: process.env.NEXT_PUBLIC_DEVELOPERS_URL || "/building",
+  status: process.env.NEXT_PUBLIC_STATUS_URL || "https://status.devnet.bombyx.network",
+  developers: process.env.NEXT_PUBLIC_DEVELOPERS_URL || "https://developers.bombyx.network",
   github: process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/BombyxNetwork",
   x: process.env.NEXT_PUBLIC_X_URL || "https://x.com/bombyxnet",
 };

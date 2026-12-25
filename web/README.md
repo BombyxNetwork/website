@@ -36,7 +36,7 @@ Run `npm ci` and `npm run dev` from each desired directory. Port 3003 is deliber
 
 The header links to Ecosystem, Docs, Explorer, the Apps menu, and the White Paper. Share `/whitepaper` for the HTML reader with a social preview. The embedded PDF is served at `/whitepaper.pdf` from `../docs/whitepaper/bombyx-whitepaper.pdf`. In the last scene, the same threads rise from the cocoon and gather into a gold ribbon that keeps moving when scrolling stops. A still image replaces the ribbon when reduced motion is enabled or Canvas is unavailable. The footer groups links under Network, Apps, and Resources. X and GitHub appear below the brand description. Explorer, Wallet, Faucet, Compute console, Provider, Docs, Join the devnet, White Paper, X, GitHub and Privacy Policy open in a new tab. Unreleased apps and tools open `/building` in the current tab.
 
-The launch links are controlled by `siteLink` in `lib/sites.ts`. The same settings generate the Cloudflare Pages `_redirects` file during export. Status, Developers and Ecosystem default to `/building`. The Join the devnet link uses `NEXT_PUBLIC_DOCS_URL` and opens `/guides/public-devnet`.
+The launch links are controlled by `siteLink` in `lib/sites.ts`. The same settings generate the Cloudflare Pages `_redirects` file during export. The Join the devnet link uses `NEXT_PUBLIC_DOCS_URL` and opens `/guides/public-devnet`.
 
 ## Building page
 
