@@ -12,6 +12,7 @@ export const sites = {
   developers: process.env.NEXT_PUBLIC_DEVELOPERS_URL || "https://developers.bombyx.network",
   github: process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/BombyxNetwork",
   x: process.env.NEXT_PUBLIC_X_URL || "https://x.com/bombyxnet",
+  discord: process.env.NEXT_PUBLIC_DISCORD_URL || "https://discord.gg/DXY59GGCNB",
 };
 
 export const newTab = { target: "_blank", rel: "noopener noreferrer" };

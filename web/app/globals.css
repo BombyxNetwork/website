@@ -68,6 +68,7 @@ main { position: relative; z-index: 1; }
 section { min-height: 120svh; position: relative; display: flex; justify-content: center; align-items: flex-start; padding: 62svh 24px 12svh; }
 section:last-child { min-height: 100svh; }
 .line { margin: 0; width: min(18ch, calc(100vw - 48px)); text-align: center; font-size: clamp(26px, 3.2vw, 44px); font-weight: 300; line-height: 1.15; letter-spacing: -.01em; }
+.line:not(.final-line) { text-wrap: balance; }
 .opening-line { font-size: clamp(44px, 6vw, 88px); max-width: 18ch; }
 [data-motion='full'] .line { position: absolute; top: 62svh; left: 0; right: 0; margin-inline: auto; will-change: opacity, transform; }
 [data-motion='full'] .line:not(.opening-line) { opacity: 0; pointer-events: none; }
@@ -113,8 +114,8 @@ section:last-child { min-height: 100svh; }
 }
 .apps-menu-panel a { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border-radius: 7px; background: none; }
 .apps-menu-panel a:hover { background: #201e1a; }
-.apps-menu-panel strong { font-weight: 500; }
-.apps-menu-panel span { font-size: 12px; color: #aaa69d; letter-spacing: 0; }
+.apps-menu-panel strong { font-size: 14px; font-weight: 550; letter-spacing: 0; }
+.apps-menu-panel span { font-size: 12px; color: #bcb9b1; letter-spacing: 0; text-wrap: pretty; }
 .apps-menu-panel .menu-ecosystem { display: none; }
 .apps-menu-panel .menu-directory { flex-direction: row; justify-content: space-between; margin-top: 5px; border-top: 1px solid #302f2d; border-radius: 0; }
 .apps-menu-panel .menu-directory span { color: inherit; font-size: 14px; }
@@ -238,14 +239,13 @@ section:last-child { min-height: 100svh; }
   line-height: 22px;
   letter-spacing: .08em;
   text-transform: uppercase;
-  margin-bottom: 10px;
+  margin-bottom: 6px;
 }
 .footer-inner li a {
   display: inline-flex;
   align-items: center;
   min-height: 36px;
   font-size: 13px;
-  letter-spacing: -.01em;
   color: #e4e1db;
   background: none;
 }
@@ -290,7 +290,6 @@ section:last-child { min-height: 100svh; }
   .footer-identity p { grid-column: 1 / -1; }
   .footer-identity .social-links { grid-area: 1 / 2; margin: 0 -10px 0 0; }
   .footer-inner nav { grid-template-columns: repeat(3, max-content); justify-content: space-between; padding-top: 0; }
-  .footer-inner h2 { margin-bottom: 6px; }
   .footer-bottom { padding-bottom: env(safe-area-inset-bottom); }
   .final-line {
     min-height: 398px;
