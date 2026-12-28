@@ -38,7 +38,7 @@ export default function DownloadPage() {
               <span className="dl-badge dl-badge-ember">Direct Download</span>
             </div>
             <p>
-              Official signed ARM64 release APK with native Rust PoUW mining, local Qwen3.5-0.8B int7 inference, thermal &amp; charge guards, and signed OTA updates.
+              Official signed ARM64 release APK with native Rust PoUW mining, local Qwen3.5-0.8B int7 inference, gateway AI Provider mode, thermal &amp; charge guards, and signed OTA updates.
             </p>
             <ul className="dl-specs">
               <li>Android 8.0+ (API 26) · arm64-v8a · 16 KB aligned</li>
@@ -47,7 +47,7 @@ export default function DownloadPage() {
             </ul>
             <div className="dl-actions">
               <a className="dl-btn dl-btn-solid" href={sites.androidApk} {...newTab}>
-                Download APK (v0.1.0) ↗
+                Download APK (v0.1.1) ↗
               </a>
               <a className="dl-btn" href={sites.androidRelease} {...newTab}>
                 SHA-256 &amp; Release Notes
