@@ -5,7 +5,7 @@ import { siteMetadata } from "@/lib/seo";
 import "./privacy.css";
 
 const title = "Privacy Policy";
-const description = "How Bombyx Labs handles website visits, wallet connections, faucet requests and public blockchain data, and how to contact us about your privacy.";
+const description = "How Bombyx Labs handles website visits, mobile apps, wallet connections, faucet requests and public blockchain data, and how to contact us about your privacy.";
 
 export const metadata: Metadata = {
   title,
@@ -53,6 +53,15 @@ const topics = [
     </>,
   },
   {
+    id: "mobile",
+    heading: "Bombyx Mobile app",
+    content: <>
+      <p>The Bombyx mobile app for iOS and Android does not require an account, does not collect personal profiles, does not display advertisements, and does not include third-party analytics or cross-app tracking SDKs.</p>
+      <p>Local AI inference runs entirely on your device. When you choose to download the optional Qwen3.5-0.8B weight pack, the app fetches the model files directly from Hugging Face and verifies their SHA-256 checksum locally. Your prompts and generated responses stay on your device and are not sent to Bombyx Labs.</p>
+      <p>Your preferences, worker label and optional receiving address are stored locally on your device. If you connect to a pool or use the optional ML-KEM device key mode, the device key seed stays in app-private storage and only your public receiving address, worker label and submitted PoUW shares are sent to the configured pool, which receives your IP address as part of standard network requests. Signed over-the-air update checks fetch a static update manifest without sending device identifiers.</p>
+    </>,
+  },
+  {
     id: "compute",
     heading: "Compute and provider tools",
     content: <>
@@ -88,13 +97,13 @@ export default function PrivacyPage() {
       <Header home="/" />
       <main className="privacy" id="policy">
         <h1>Privacy Policy</h1>
-        <p className="privacy-date">Last updated <time dateTime="2026-12-14">December 14, 2026</time></p>
+        <p className="privacy-date">Last updated <time dateTime="2026-12-28">December 28, 2026</time></p>
         <div className="privacy-layout">
           <nav aria-label="Privacy policy contents">
             {topics.map(({ id, heading }) => <a key={id} href={`#${id}`}>{heading}</a>)}
           </nav>
           <article>
-            <p>This policy describes how Bombyx Labs handles information when you use bombyx.network, the tools we operate and the Bombyx Wallet extension. Independent node operators, pools and third-party apps decide how they handle information you send to them.</p>
+            <p>This policy describes how Bombyx Labs handles information when you use bombyx.network, the Bombyx mobile app, the tools we operate and the Bombyx Wallet extension. Independent node operators, pools and third-party apps decide how they handle information you send to them.</p>
             {topics.map(({ id, heading, content }) => (
               <div key={id}>
                 <h2 id={id}>{heading}</h2>

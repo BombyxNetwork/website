@@ -13,6 +13,8 @@ const groups = [
   {
     title: "Apps",
     links: [
+      ["Web Miner", siteLink("mine")],
+      ["Mobile App", siteLink("download")],
       ["Wallet", siteLink("wallet")],
       ["Compute console", siteLink("console"), "Console"],
       ["Provider", siteLink("provider")],

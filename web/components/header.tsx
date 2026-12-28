@@ -4,6 +4,8 @@ import { useEffect, useRef } from "react";
 import { siteLink } from "@/lib/sites";
 
 const apps = [
+  ["mine", "Web Miner", "Mine PoUW directly in your browser."],
+  ["download", "Download", "Official Android APK & mobile options."],
   ["wallet", "Wallet", "Install or preview the browser extension."],
   ["console", "Compute console", "Submit batches and download results."],
   ["provider", "Provider", "Track payouts and gateway activity."],
