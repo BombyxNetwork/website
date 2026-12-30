@@ -15,10 +15,10 @@ export const sites = {
   github: process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/BombyxNetwork",
   androidApk:
     process.env.NEXT_PUBLIC_ANDROID_APK_URL ||
-    "https://github.com/BombyxNetwork/mining/releases/download/mobile-v0.1.1/Bombyx-v0.1.1-android-arm64.apk",
+    "https://github.com/BombyxNetwork/mining/releases/download/mobile-v0.1.2/Bombyx-v0.1.2-android-arm64.apk",
   androidRelease:
     process.env.NEXT_PUBLIC_ANDROID_RELEASE_URL ||
-    "https://github.com/BombyxNetwork/mining/releases/tag/mobile-v0.1.1",
+    "https://github.com/BombyxNetwork/mining/releases/tag/mobile-v0.1.2",
   iosTestFlight:
     process.env.NEXT_PUBLIC_IOS_TESTFLIGHT_URL || "https://mine.devnet.bombyx.network",
   x: process.env.NEXT_PUBLIC_X_URL || "https://x.com/bombyxnet",

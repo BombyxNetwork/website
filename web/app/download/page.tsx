@@ -47,7 +47,7 @@ export default function DownloadPage() {
             </ul>
             <div className="dl-actions">
               <a className="dl-btn dl-btn-solid" href={sites.androidApk} {...newTab}>
-                Download APK (v0.1.1) ↗
+                Download APK (v0.1.2) ↗
               </a>
               <a className="dl-btn" href={sites.androidRelease} {...newTab}>
                 SHA-256 &amp; Release Notes
